@@ -1,5 +1,7 @@
 # Repo Digest Audit
 
+Prevent AI from hallucinating when reading repositories. Treat the repo as the source of truth, limit summaries, wikis, RAG, and notebooks to search and ideation, and use commit-pinned digests with adversarial tests for critical checks.
+
 AIにリポジトリを読ませるとき、要約や検索結果の欠落から作り話をさせないためのスキルです。
 
 リポジトリを正本とし、要約メモ、Wiki、RAG、Notebookなどの派生ビューは
